@@ -1,0 +1,42 @@
+# Broodstock Technologies uptime monitoring (Upptime v1.46.5, hardened Dec 18 2026)
+# SECURITY: this whole file is published on the public status page.
+# Never put a token, password or secret URL in it, and never use $GH_PAT or $GITHUB_* here.
+# Only add a client's site after the client has agreed to public monitoring.
+owner: Duluchan
+repo: bst-status
+
+# Least privilege: the built-in GitHub token can't change repo settings, so skip those calls.
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+skipDeleteIssues: true
+
+assignees:
+  - Duluchan
+
+sites:
+  - name: Broodstock Technologies
+    url: https://broodstocktechnologies.com
+    icon: https://broodstocktechnologies.com/favicon.svg
+  - name: Broodstock
+    url: https://broodstock.app
+    icon: https://broodstock.app/favicon.png
+  - name: Broodstock web app
+    url: https://broodstock.app/app
+    icon: https://broodstock.app/favicon.png
+  - name: LoftBoss
+    url: https://loftboss.com
+    icon: https://loftboss.com/brand/loftbosslogoblack.png
+
+status-website:
+  cname: status.broodstocktechnologies.com
+  logoUrl: https://broodstocktechnologies.com/favicon.svg
+  favicon: https://broodstocktechnologies.com/favicon.svg
+  name: Broodstock Technologies Status
+  introTitle: "Live status for the websites and apps we run"
+  introMessage: Every site is checked every 5 minutes. If something goes down, we know about it right away.
+  navbar:
+    - title: Status
+      href: /
+    - title: Broodstock Technologies
+      href: https://broodstocktechnologies.com
